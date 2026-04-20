@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap');
+
+:root {
+  --primary-color: #24221f; /* Heritage dark espresso */
+  --primary-hover: #3a3733;
+  --bg-color: #d2cebf; /* Elegant mid-tone taupe/khaki */
+  --text-main: #24221f; 
+  --text-muted: #5f5c53;
+  --border-color: #b5b1a3; /* Deeper stone border */
+  --card-bg: #dad6c8; /* Subtle lift from background */
+  --danger: #8c5a52; 
+  --success: #515d4d; 
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: 0.02em;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-logo h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--primary-color);
+}
+
+h1 { font-size: 3rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.5rem; }
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 0.4s ease;
+}
+
+a:hover {
+  opacity: 0.6;
+}
+
+/* Base Layout Container */
+.main-content {
+  min-height: calc(100vh - 80px);
+  padding: 4rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Navbar */
+.navbar {
+  background-color: rgba(210, 206, 191, 0.95); /* Matches bg-color */
+  backdrop-filter: blur(5px);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.navbar-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-logo h2 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 3rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.navbar-actions {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.icon-btn {
+  position: relative;
+  font-size: 1.25rem;
+  color: var(--primary-color);
+  transition: opacity 0.4s ease;
+}
+
+.icon-btn:hover {
+  opacity: 0.5;
+}
+
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background-color: var(--primary-color);
+  color: var(--card-bg);
+  font-size: 0.65rem;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.page-container {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}

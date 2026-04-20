@@ -1,0 +1,200 @@
+﻿
+> project-2@0.0.0 build
+> vite build
+
+[36mvite v8.0.2 [32mbuilding client environment for production...[36m[39m
+[2K
+transforming...Γ£ô 544 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.45 kB Γöé gzip:   0.29 kB
+dist/assets/index-BzA5XwpA.css   30.86 kB Γöé gzip:   5.50 kB
+dist/assets/index-fRBJMAgo.js   605.86 kB Γöé gzip: 192.20 kB
+
+node.exe : 
+[33m[plugin 
+builtin:vite-reporter] 
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: ([33m[plugin    
+ builtin:vite-repor    
+ter] :String) [],     
+RemoteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+(!) Some chunks are 
+larger than 500 kB 
+after minification. 
+Consider:
+- Using dynamic 
+import() to code-split 
+the application
+- Use build.rolldownOpt
+ions.output.codeSplitti
+ng to improve 
+chunking: https://rolld
+own.rs/reference/Output
+Options.codeSplitting
+- Adjust chunk size 
+limit for this warning 
+via build.chunkSizeWarn
+ingLimit.[39m
+[31mΓ£ù[39m Build 
+failed in 439ms
+[31merror during 
+build:
+[31mBuild failed with 
+1 error:
+
+Error: [vite]: 
+Rolldown failed to 
+resolve import "@hookfo
+rm/resolvers/yup" from 
+"C:/Users/Ayush 
+Saini/Desktop/WEB 
+DEV/FRESHMAN/TERM 
+3/PROJECT 2/src/pages/C
+heckout.jsx".
+This is most likely 
+unintended because it 
+can break your 
+application at runtime.
+If you do want to 
+externalize this 
+module explicitly add 
+it to
+`build.rollupOptions.ex
+ternal`
+    at viteLog (file://
+/C:/Users/Ayush%20Saini
+/Desktop/WEB%20DEV/FRES
+HMAN/TERM%203/PROJECT%2
+02/node_modules/vite/di
+st/node/chunks/node.js:
+32922:57)
+    at file:///C:/Users
+/Ayush%20Saini/Desktop/
+WEB%20DEV/FRESHMAN/TERM
+%203/PROJECT%202/node_m
+odules/vite/dist/node/c
+hunks/node.js:32958:71
+    at onwarn (file:///
+C:/Users/Ayush%20Saini/
+Desktop/WEB%20DEV/FRESH
+MAN/TERM%203/PROJECT%20
+2/node_modules/@vitejs/
+plugin-react/dist/index
+.js:40:7)
+    at file:///C:/Users
+/Ayush%20Saini/Desktop/
+WEB%20DEV/FRESHMAN/TERM
+%203/PROJECT%202/node_m
+odules/vite/dist/node/c
+hunks/node.js:32958:28
+    at onRollupLog (fil
+e:///C:/Users/Ayush%20S
+aini/Desktop/WEB%20DEV/
+FRESHMAN/TERM%203/PROJE
+CT%202/node_modules/vit
+e/dist/node/chunks/node
+.js:32953:63)
+    at onLog (file:///C
+:/Users/Ayush%20Saini/D
+esktop/WEB%20DEV/FRESHM
+AN/TERM%203/PROJECT%202
+/node_modules/vite/dist
+/node/chunks/node.js:32
+723:4)
+    at file:///C:/Users
+/Ayush%20Saini/Desktop/
+WEB%20DEV/FRESHMAN/TERM
+%203/PROJECT%202/node_m
+odules/rolldown/dist/sh
+ared/rolldown-build-CL9
+PyQ2E.mjs:49:26
+    at logger (file:///
+C:/Users/Ayush%20Saini/
+Desktop/WEB%20DEV/FRESH
+MAN/TERM%203/PROJECT%20
+2/node_modules/rolldown
+/dist/shared/rolldown-b
+uild-CL9PyQ2E.mjs:40:3)
+    at onLog (file:///C
+:/Users/Ayush%20Saini/D
+esktop/WEB%20DEV/FRESHM
+AN/TERM%203/PROJECT%202
+/node_modules/rolldown/
+dist/shared/bindingify-
+input-options-DVAZE22h.
+mjs:1972:32)[31m
+    at aggregateBinding
+ErrorsIntoJsError (file
+:///C:/Users/Ayush%20Sa
+ini/Desktop/WEB%20DEV/F
+RESHMAN/TERM%203/PROJEC
+T%202/node_modules/roll
+down/dist/shared/error-
+D8cGyrC7.mjs:48:18)
+    at 
+unwrapBindingResult (fi
+le:///C:/Users/Ayush%20
+Saini/Desktop/WEB%20DEV
+/FRESHMAN/TERM%203/PROJ
+ECT%202/node_modules/ro
+lldown/dist/shared/erro
+r-D8cGyrC7.mjs:18:128)
+    at #build (file:///
+C:/Users/Ayush%20Saini/
+Desktop/WEB%20DEV/FRESH
+MAN/TERM%203/PROJECT%20
+2/node_modules/rolldown
+/dist/shared/rolldown-b
+uild-CL9PyQ2E.mjs:3313:
+34)
+    at async 
+buildEnvironment (file:
+///C:/Users/Ayush%20Sai
+ni/Desktop/WEB%20DEV/FR
+ESHMAN/TERM%203/PROJECT
+%202/node_modules/vite/
+dist/node/chunks/node.j
+s:32829:64)
+    at async 
+Object.build (file:///C
+:/Users/Ayush%20Saini/D
+esktop/WEB%20DEV/FRESHM
+AN/TERM%203/PROJECT%202
+/node_modules/vite/dist
+/node/chunks/node.js:33
+251:19)
+    at async 
+Object.buildApp (file:/
+//C:/Users/Ayush%20Sain
+i/Desktop/WEB%20DEV/FRE
+SHMAN/TERM%203/PROJECT%
+202/node_modules/vite/d
+ist/node/chunks/node.js
+:33248:153)
+    at async 
+CAC.<anonymous> (file:/
+//C:/Users/Ayush%20Sain
+i/Desktop/WEB%20DEV/FRE
+SHMAN/TERM%203/PROJECT%
+202/node_modules/vite/d
+ist/node/cli.js:778:3) 
+{
+  errors: 
+[Getter/Setter]
+}[39m
